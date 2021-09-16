@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
@@ -30,7 +30,9 @@
     "ngx-owl-carousel-o": "^6.0.0",
     "ngx-spinner": "^12.0.0",
     "ngx-toastr": "^14.0.0",
-    "rxjs": "~6.6.0",
+    "rxjs": "^6.6.7",
+    "rxjs-compat": "^6.6.7",
+    "rxjs-observable": "0.0.7",
     "sweetalert2": "^11.0.19",
     "tslib": "^2.2.0",
     "zone.js": "~0.11.4"
